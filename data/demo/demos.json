@@ -1,0 +1,53 @@
+[
+ {
+  "key": "f1o01",
+  "label": "Older heart (77)",
+  "file": "demo/f1o01.csv",
+  "kind": "ecg",
+  "fs": 250,
+  "beats": "demo/f1o01.beats.txt",
+  "resp_peak_hz": 0.25,
+  "age": 77,
+  "sex": "F",
+  "citation": "Fantasia f1o01 (PhysioNet, ODC-By 1.0); Iyengar et al. 1996; Goldberger et al. 2000"
+ },
+ {
+  "key": "f1y01",
+  "label": "Young heart (23)",
+  "file": "demo/f1y01.csv",
+  "kind": "ecg",
+  "fs": 250,
+  "beats": "demo/f1y01.beats.txt",
+  "resp_peak_hz": 0.3167,
+  "age": 23,
+  "sex": "F",
+  "citation": "Fantasia f1y01 (PhysioNet, ODC-By 1.0); Iyengar et al. 1996; Goldberger et al. 2000"
+ },
+ {
+  "key": "rr",
+  "label": "RR file (systole)",
+  "file": "demo/rr.txt",
+  "kind": "rr",
+  "fs": null,
+  "beats": null,
+  "resp_peak_hz": null,
+  "age": null,
+  "sex": null,
+  "citation": "systole example rr.txt (Apache-2.0), Legrand and Allen 2022",
+  "kubios": {
+   "mean_rr": 883.24,
+   "sdnn": 84.691,
+   "rmssd": 45.545,
+   "pnn50": 26.23,
+   "sd1": 32.273,
+   "sd2": 115.38,
+   "vlf": 4504.4,
+   "lf": 2393.9,
+   "hf": 566.3,
+   "lf_hf": 4.227,
+   "vlf_peak": 0.03125,
+   "lf_peak": 0.066406,
+   "hf_peak": 0.3125
+  }
+ }
+]
